@@ -23,8 +23,9 @@ jobs:
           git config user.name "Tailr data bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          if git diff --cached --quiet; then echo "No changes this week"; exit 0; fi
+          if git diff --cached --quiet -- data/funded_startups.json; then echo "No data changes this week"; exit 0; fi
           NEW=$(python -c "import json;print(json.load(open('data/meta.json'))['new_this_update'])")
           TOTAL=$(python -c "import json;print(json.load(open('data/meta.json'))['companies'])")
-          git commit -m "Week of $(date -u +'%d %b %Y'): +${NEW} companies (${TOTAL} total)"
+          if [ "$NEW" = "0" ]; then MSG="Corrections, week of $(date -u +'%d %b %Y') (${TOTAL} total)"; else MSG="Week of $(date -u +'%d %b %Y'): +${NEW} companies (${TOTAL} total)"; fi
+          git commit -m "$MSG"
           git push
