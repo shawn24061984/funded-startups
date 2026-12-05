@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to https://tailrcrm.com/funded-startups"
+title: "Recently funded B2B startups (open dataset, updated weekly)"
+type: dataset
+authors:
+  - name: "Tailr"
+    website: "https://tailrcrm.com"
+license: CC-BY-4.0
+url: "https://tailrcrm.com/funded-startups"
+keywords:
+  - startups
+  - venture capital
+  - funding
+  - B2B
+  - open data

@@ -1,0 +1,4 @@
+# Changelog
+
+## 05 Dec 2026
+- First public release: 1,098 companies (US 537, Europe 220, India 198, Middle East 143).
