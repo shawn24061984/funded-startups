@@ -20,7 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 LIVE = "https://tailrcrm.com/funded-startups/data.json"
 PAGE = "https://tailrcrm.com/funded-startups"
-REPO = os.environ.get("GITHUB_REPOSITORY", "tailrcrm/funded-startups")
+REPO = os.environ.get("GITHUB_REPOSITORY", "shawn24061984/funded-startups")
 UTM = "?utm_source=github&utm_medium=dataset&utm_campaign=funded-startups"
 FIELDS = ["name", "website", "one_liner", "industry", "location", "region", "round", "amount", "usd", "date", "investors", "source_url"]
 HEAD = ["company", "website", "what_they_do", "industry", "location", "region", "round", "amount_reported", "amount_usd",

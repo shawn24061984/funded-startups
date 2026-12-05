@@ -90,18 +90,18 @@ Maintained by [Tailr](https://tailrcrm.com/funded-startups?utm_source=github&utm
 **Python (pandas)**
 ```python
 import pandas as pd
-df = pd.read_csv("https://raw.githubusercontent.com/tailrcrm/funded-startups/main/data/funded_startups.csv")
+df = pd.read_csv("https://raw.githubusercontent.com/shawn24061984/funded-startups/main/data/funded_startups.csv")
 df[df.region == "Europe"].head()
 ```
 
 **Google Sheets**
 ```
-=IMPORTDATA("https://raw.githubusercontent.com/tailrcrm/funded-startups/main/data/funded_startups.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/shawn24061984/funded-startups/main/data/funded_startups.csv")
 ```
 
 **Command line**
 ```bash
-curl -sL https://raw.githubusercontent.com/tailrcrm/funded-startups/main/data/funded_startups.csv -o funded_startups.csv
+curl -sL https://raw.githubusercontent.com/shawn24061984/funded-startups/main/data/funded_startups.csv -o funded_startups.csv
 ```
 
 ## How the list is made
