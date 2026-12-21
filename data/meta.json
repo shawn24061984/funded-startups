@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05",
- "companies": 1098,
+ "updated": "2026-12-21",
+ "companies": 1188,
  "by_region": {
-  "US": 537,
-  "Europe": 220,
-  "India": 198,
-  "Middle East": 143
+  "US": 570,
+  "Europe": 251,
+  "India": 212,
+  "Middle East": 155
  },
- "new_this_update": 0,
+ "new_this_update": 90,
  "source": "https://tailrcrm.com/funded-startups",
  "license": "CC-BY-4.0"
 }
