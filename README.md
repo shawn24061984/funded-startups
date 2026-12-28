@@ -1,13 +1,13 @@
 # Recently funded B2B startups (open dataset, updated every Monday)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](LICENSE)
-![Companies](https://img.shields.io/badge/companies-1,188-green.svg)
-![Last updated](https://img.shields.io/badge/updated-21_Dec_2026-orange.svg)
+![Companies](https://img.shields.io/badge/companies-1,200-green.svg)
+![Last updated](https://img.shields.io/badge/updated-28_Dec_2026-orange.svg)
 
-**1,188 B2B startups that recently raised money** in the US (570), Europe (251), India (212) and the Middle East (155).
+**1,200 B2B startups that recently raised money** in the US (572), Europe (255), India (217) and the Middle East (156).
 Each row gives the company, what it does, the round, the amount in US dollars, the date, the investors and a link to the public source.
 
-Last updated: **21 Dec 2026**. New rounds are added every week.
+Last updated: **28 Dec 2026**. New rounds are added every week.
 
 Maintained by [Tailr](https://tailrcrm.com/funded-startups?utm_source=github&utm_medium=dataset&utm_campaign=funded-startups), the signal-led prospecting CRM for outbound teams. Browse and filter the list at **[tailrcrm.com/funded-startups](https://tailrcrm.com/funded-startups?utm_source=github&utm_medium=dataset&utm_campaign=funded-startups)**.
 
@@ -25,6 +25,17 @@ Maintained by [Tailr](https://tailrcrm.com/funded-startups?utm_source=github&utm
 
 | Company | What they do | Region | Round | Amount (USD) | Date | Source |
 |---|---|---|---|---|---|---|
+| [OASYS NOW](https://www.oasysnow.com) | Health data software for hospitals and research organisations: de-identifies patient records and pre-screens patients for clinical trials | Europe | Seed | ~$3.2M | 2026-12-22 | [link](https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/) |
+| [Decapods](https://www.decapods.in) | AI-run aquaculture and animal-protein platform working with farm owners, feed makers and processors | India | Pre-Series A | USD 1M | 2026-12-22 | [link](https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/) |
+| [Clixie AI](https://www.clixie.ai) | Interactive video platform that adds quizzes, branching and tracking to training, customer education, sales and marketing videos | US | Seed | $1M | 2026-12-22 | [link](https://www.prnewswire.com/news-releases/clixie-ai-completes-1-million-seed-round-led-by-cityside-ventures-and-birmingham-angels-302972897.html) |
+| [Byzanlink](https://byzanlink.com) | Infrastructure that lets financial institutions, fund administrators and asset managers issue and manage tokenised real-world assets on-chain | Middle East | Seed | $4.7M | 2026-12-22 | [link](https://www.wamda.com/2026/12/byzanlink-secures-4-7-million-automate-digital-asset-management) |
+| [Atomgrid](https://www.atomgrid.in) | Specialty chemicals contract development, manufacturing and sourcing for pharma, agrochemical and personal-care customers | India | Growth capital (structured credit) | ~$2.2M | 2026-12-22 | [link](https://entrackr.com/snippets/aavishkaar-capital-leads-rs-20-cr-in-specialty-chemicals-startup-atomgrid-12937144) |
+| [Quantivly](https://www.quantivly.com) | AI software for radiology departments that models scanner, RIS and PACS data and uses agents for scheduling, protocoling and post-exam audits | US | Series A | $7.5M | 2026-12-21 | [link](https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html) |
+| [NuPlay AI](https://www.nuplay.ai) | Builds AI agents and applications that automate customer-experience and employee-productivity workflows for enterprises | India | Series A (extension) | Not disclosed | 2026-12-21 | [link](https://entrackr.com/snippets/indigo-ventures-invests-in-nuplay-ai-12932267) |
+| [Lymph Labs](https://www.lymphlabs.ai) | AI medical-evidence assistant that helps doctors search, summarise and cite medical research | India | Seed | ~$4.1M | 2026-12-21 | [link](https://inc42.com/buzz/lymph-labs-raises-%E2%82%B938-cr-from-upgrad-to-build-ai-platform-for-doctors/) |
+| [Epicure Robotics](https://www.epicurerobotics.com) | Robotic smoothie and beverage kiosks placed by businesses such as offices, tech parks, co-working spaces and malls | India | Pre-seed | USD 1M | 2026-12-21 | [link](https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/) |
+| [Earendil](https://earendil.com) | Open-source AI agent tooling (Pi, Pi Roam, Radius) for developers and teams building and running AI agents | Europe | Seed | $25M | 2026-12-21 | [link](https://www.trendingtopics.eu/earendil-finanzierung-25-mio-dollar/) |
+| [Desert Ant Labs](https://desertant.com) | Builds small on-device AI models and an SDK so app makers can run speech and vision AI on phones and laptops | Europe | Seed | ~$22.5M | 2026-12-21 | [link](https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/) |
 | [XIOS/3](https://xios3.com) | App format and runtime for apps written by AI, plus a platform and services for AI and vibe-coding companies | Europe | Not stated | ~$12.8M | 2026-12-18 | [link](https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/) |
 | [Turnleaf Analytics](https://turnleafanalytics.com) | Macro forecasts and alternative data feeds (inflation, GDP) for investors, banks, corporates and policymakers | Europe | Seed | ~$5.1M | 2026-12-18 | [link](https://www.therecursive.com/turnleaf-analytics-raises-eur4-8m-backed-by-fuel-ventures-and-brightcap-ventures/) |
 | [Sablefell](https://sablefell.com) | AI-driven cyber defence tools for critical infrastructure operators, large companies and public agencies | Europe | Pre-seed | $7M | 2026-12-18 | [link](https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/) |
@@ -45,28 +56,17 @@ Maintained by [Tailr](https://tailrcrm.com/funded-startups?utm_source=github&utm
 | [VyomIC](https://vyomic.space) | Building a low Earth orbit satellite constellation for precise positioning, navigation and timing for telecom, finance, aviation and defence customers | India | Not stated | $11.5M | 2026-12-16 | [link](https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/) |
 | [Tera AI](https://tera-ai.com) | Camera-based navigation AI that lets aircraft, drones, ground vehicles and ships navigate without GPS, sold to defense and commercial operators | US | Series A | Undisclosed | 2026-12-16 | [link](https://www.thesaasnews.com/news/tera-ai-raises-undisclosed-series-a/) |
 | [Starlight](https://get-starlight.com) | Embedded platform that lets banks and credit unions match customers with government benefits and guide them through applications | US | Seed | $5.3M | 2026-12-16 | [link](https://dealroom.co/news/182427-starlight-raises-5-3m-to-put-benefits-access-inside-banking-apps/) |
-| [SpaceRelays](https://www.spacerelays.com) | Sells optical communication terminals and relay-satellite connectivity to satellite operators | India | Pre-seed | ~$929K | 2026-12-16 | [link](https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544) |
+| [SpaceRelays](https://www.spacerelays.com) | Sells optical communication terminals and relay-satellite connectivity to satellite operators | India | Pre-seed | ~$924K | 2026-12-16 | [link](https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544) |
 | [Sencure](https://www.sencure.com) | Low-power biosensor chips that capture heart, brain and muscle signals for medical device and wearable makers | Europe | Series B (first close) | ~$9.1M | 2026-12-16 | [link](https://bits-chips.com/article/sencure-raises-e8-5m-to-commercialize-biosensor-chip/) |
-| [QphoX](https://www.qphox.eu) | Quantum interconnect hardware that links quantum processors, for quantum computer makers | Europe | Series A | ~$26.8M | 2026-12-16 | [link](https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/) |
+| [QphoX](https://www.qphox.eu) | Quantum interconnect hardware that links quantum processors, for quantum computer makers | Europe | Series A | ~$26.7M | 2026-12-16 | [link](https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/) |
 | [One100](https://one100.ai) | AI phone assistant for doctors' offices and hospitals that books appointments and takes requests | Europe | Pre-seed | ~$2.1M | 2026-12-16 | [link](https://www.thesaasnews.com/news/one100-raises-2m-pre-seed/) |
 | [Mnzil](https://mnzil.com) | Licensed workforce housing, transport and catering for employers in Saudi Arabia | Middle East | Series B | $61.4M | 2026-12-16 | [link](https://www.wamda.com/en/2026/12/saudi-proptech-mnzil-secures-61-4-million-series-b-led-beco-capital) |
 | [GenWorks Health](https://www.genworkshealth.com) | Supplies and services medical devices and diagnostics (women's health, cardiology, radiology, newborn care) to hospitals and clinics | India | Growth equity | ~$7.1M | 2026-12-16 | [link](https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity) |
 | [Effective AI](https://effectiveailabs.com) | Governed AI platform for insurance carriers and MGAs to launch products, expand underwriting capacity and automate policy servicing | US | Seed | $10M | 2026-12-16 | [link](https://www.thesaasnews.com/news/effective-ai-raises-10m-seed/) |
 | [Dynolt](https://dynolt.com) | Designs and manufactures power electronics, including EV chargers, for businesses | India | Pre-Series A | $5M | 2026-12-16 | [link](https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc) |
 | [Doctario](https://doctario.de) | Digital billing service for private medical services that codes, invoices and tracks payments for clinics and practices | Europe | Pre-seed | ~$979K | 2026-12-16 | [link](https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/) |
-| [TrueEngage](https://trueengage.com) | Software adding chat, voice and video customer contact to websites, apps and kiosks, running inside contact-centre systems | Europe | Seed | $1.5M | 2026-12-15 | [link](https://tech.eu/2026/12/15/polands-trueengage-raises-15m-to-unify-customer-conversations-across-chat-voice-and-video) |
-| [Mentiora](https://mentiora.ai) | Customer data layer and AI agents that resolve customer service requests using a company's helpdesk and CRM data | Europe | Seed | ~$12.8M | 2026-12-15 | [link](https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai/) |
-| [Irregular](https://www.irregular.com) | Security lab that tests advanced AI models against realistic cyberattacks for AI labs and governments | Middle East | Series B | $200M | 2026-12-15 | [link](https://www.calcalistech.com/ctechnews/article/peki3qp7w) |
-| [IonKraft](https://ionkraft.com) | Plasma coating technology that makes plastic packaging recyclable for packaging producers | Europe | Series A | ~$9.6M | 2026-12-15 | [link](https://tech.eu/2026/12/15/ionkraft-secures-eur9m-series-a-to-accelerate-the-shift-to-recyclable-packaging/) |
-| [humanizetech.ai](https://www.humanizetech.ai) | Agentic AI platform that automates SAP, Salesforce and ServiceNow implementation projects | India | Seed | ~$2.7M | 2026-12-15 | [link](https://www.startupwire.in/post/humanizetech-ai-raises-25-crore-seed-ian-enterprise-agentic-ai) |
-| [Calcore](https://www.calcore.ai) | Builds and runs AI data centres in Europe sited where power and grid capacity already exist | Europe | Seed | ~$33.2M | 2026-12-15 | [link](https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/) |
-| [assemblean](https://www.assemblean.com) | AI-powered production-as-a-service platform handling prototyping to series manufacturing for industrial customers | Europe | Series A | ~$18.7M | 2026-12-15 | [link](https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/) |
-| [Amorphous](https://amorphous.health) | AI that turns hospitals' free-text clinical notes into structured data staff can query in plain language | Europe | Pre-seed | $2.3M | 2026-12-15 | [link](https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/) |
-| [Stag](https://stag.io) | Change simulation platform that lets engineers and AI agents test how code changes affect cloud and Kubernetes infrastructure before release | US | Seed | $10.2M | 2026-12-14 | [link](https://www.thesaasnews.com/news/stag-raises-10-2m-seed/) |
-| [ShopperAI](https://shopperai.ai) | Uses existing store cameras to flag empty shelves and direct store staff tasks | Middle East | Funding round | $9M | 2026-12-14 | [link](https://www.calcalistech.com/ctechnews/article/bjore5tx7e) |
-| [Reliever](https://reliever.ai) | AI financial back-office platform (banking, accounting, bookkeeping, payroll) for youth sports organizations | US | Seed | $3M | 2026-12-14 | [link](https://www.thesaasnews.com/news/reliever-raises-3m-seed/) |
 
-[See all 1,188 companies](data/funded_startups.csv)
+[See all 1,200 companies](data/funded_startups.csv)
 
 ## Columns
 
